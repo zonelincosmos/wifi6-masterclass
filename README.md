@@ -1,6 +1,14 @@
-# Wi-Fi 6 (802.11ax) 逐包解剖與實體層互動大師教材
+# Wi-Fi 6 (802.11ax) 逐包解剖與實體層互動大師教材 | Interactive Packet & PHY Masterclass
+
+![Wi-Fi 6](https://img.shields.io/badge/IEEE-802.11ax%20(Wi--Fi%206)-0284c7?style=flat-square)
+![Wireshark](https://img.shields.io/badge/Wireshark-Packet%20Analysis-1679a7?style=flat-square)
+![Interactive](https://img.shields.io/badge/Format-Interactive%20HTML5-16a34a?style=flat-square)
+![GitHub Pages](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-7c3aed?style=flat-square)
 
 一份基於真實 **223,833 筆零掉包 5 GHz (Ch 44 · 160 MHz) 空口錄製** 所打造的 **10 大分頁互動式教學網頁**，從新手易懂的基礎名詞一路拆解到 RF 射頻架構、微秒級封包時序與多裝置共存實戰。
+
+> **Live Interactive Guide (English / 繁體中文)**  
+> An interactive, browser-based **IEEE 802.11ax (Wi-Fi 6) Wireshark packet analysis & RF/PHY masterclass** built from 223,833 real 5 GHz 160 MHz monitor-mode frames — covering **WPA3-SAE H2E**, **MSDU/A-MSDU/MPDU/A-MPDU/PSDU/PPDU**, **RTS/CTS (including no-TA CTS pitfalls)**, **asymmetric Rate Adaptation (2402 Mbps ↔ 34.4 Mbps)**, **4×2 Tx Beamforming (HE NDPA/NDP/BF Report)**, **Guard Interval (0.8 vs 1.6 µs)**, **LDPC**, **WMM EDCA**, **PMF (802.11w)**, and **multi-generation coexistence (Wi-Fi 4/5/6)**.
 
 > **線上直接瀏覽（GitHub Pages）**：https://zonelincosmos.github.io/wifi6-masterclass/  
 > *(註：本公開版已將真實 SSID、BSSID、裝置 MAC 位址與錄製檔名全面去識別化為 `Lab_WiFi6_AX` 與 `02:...` 範例位址，未包含任何原始 `.pcap` 檔或金鑰資訊。)*
